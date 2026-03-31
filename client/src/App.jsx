@@ -1,10 +1,9 @@
 import React from 'react'
-import ChatBoard from './ChatBoard'
-
+import ChatBoards from './components/ChatBoards'
 function App() {
   return (
     <div>
-      <ChatBoard/>
+      <ChatBoards/>
     </div>
   )
 }
